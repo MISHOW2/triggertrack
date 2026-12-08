@@ -1,4 +1,4 @@
-import { ChevronRight, Database, MessageSquare, Moon, ShieldCheck, Sun } from 'lucide-react'
+import { ChevronRight, Database, Download, MessageSquare, Moon, ShieldCheck, Sun } from 'lucide-react'
 import PageHeader from '../components/PageHeader'
 import Toggle from '../components/Toggle'
 
@@ -49,6 +49,22 @@ export default function SettingsScreen({ theme, setTheme, onNavigate }) {
             sub="Open your own email app"
             onClick={() => onNavigate('feedback')}
           />
+        </div>
+        <div className="border-t border-line">
+          <button
+            type="button"
+            data-install-app
+            className="flex min-h-16 w-full items-center gap-3 px-4 py-3 text-left"
+          >
+            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-teal-soft text-teal">
+              <Download size={20} aria-hidden />
+            </span>
+            <span className="min-w-0 flex-1">
+              <span className="block font-bold leading-tight">Install app</span>
+              <span className="block text-sm text-muted">Add TriggerTrack to your home screen</span>
+            </span>
+            <ChevronRight size={18} className="shrink-0 text-muted" aria-hidden />
+          </button>
         </div>
       </section>
 

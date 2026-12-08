@@ -38,6 +38,13 @@ export default function WelcomeScreen({ firstRun, onStart, onFeedback, onBack })
       <button onClick={onFeedback} className="min-h-14 w-full rounded-2xl border-2 border-sage text-base font-bold text-sage">
         Send feedback
       </button>
+      <button
+        type="button"
+        data-install-app
+        className="mt-2 min-h-14 w-full rounded-2xl border border-line bg-card text-base font-bold text-ink"
+      >
+        Install app
+      </button>
     </>
   )
 }
